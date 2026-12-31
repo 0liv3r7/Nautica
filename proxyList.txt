@@ -2,11 +2,11 @@
 152.67.101.72,23010,AU,Oracle Public Cloud
 170.64.152.77,7443,AU,DigitalOcean, LLC
 130.162.193.183,15401,AU,Oracle Public Cloud
-103.81.172.34,443,BD,ADN Telecom Ltd.
 103.115.253.253,443,BD,Star Internet Service
+103.81.172.34,443,BD,ADN Telecom Ltd.
 185.82.218.224,8443,BG,ITLDC EU2.SOF Datacenter Network
-185.82.218.224,9443,BG,ITLDC EU2.SOF Datacenter Network
 185.82.218.224,443,BG,ITLDC EU2.SOF Datacenter Network
+185.82.218.224,9443,BG,ITLDC EU2.SOF Datacenter Network
 185.203.116.174,443,BG,Redcluster LTD
 186.67.70.55,443,CL,ENTEL CHILE S.A.
 141.147.10.210,8881,DE,Oracle Corporation
@@ -19,8 +19,8 @@
 93.93.119.91,443,ES,ARSYS INTERNET S.L.U.
 212.227.90.142,443,ES,IONOS SE
 193.124.190.40,2053,FI,FIRST SERVER, SOCIEDAD LIMITADA
-109.169.76.23,443,GB,Iomart Managed Services Limited
 103.13.208.242,443,GB,O.M.C. COMPUTERS & COMMUNICATIONS LTD
+109.169.76.23,443,GB,Iomart Managed Services Limited
 219.76.13.166,443,HK,Hong Kong Telecommunications (HKT) Limited Mass Internet
 219.76.13.181,443,HK,Hong Kong Telecommunications (HKT) Limited Mass Internet
 221.125.10.8,57537,HK,HGC Global Communications Limited
